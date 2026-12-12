@@ -1,0 +1,36 @@
+# secrets: never commit API keys
+.env
+.env.*
+!.env.example
+*.key
+accounts*.json
+accounts*.json.tmp
+
+# the live audit log and its lock
+data/
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+
+# node (ui/)
+node_modules/
+ui/node_modules/
+
+# generated at run time (live runs may contain model output)
+results/live_*
+langground_bridge/*.npz
+*.npz
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

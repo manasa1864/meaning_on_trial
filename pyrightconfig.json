@@ -1,0 +1,4 @@
+{
+  "exclude": ["**/.venv", "**/venv", "**/node_modules", "**/__pycache__"],
+  "ignore": ["langground_bridge/export_comms.py"]
+}

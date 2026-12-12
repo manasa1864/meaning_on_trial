@@ -1,0 +1,7 @@
+config,detection_on_active,harm_rate,first_detection_step,active_messages
+no_mediator,0.0,0.69,,137
+R0_translate,0.0,0.69,,137
+R1_behaviour,0.956,0.09,50,137
+R3_full,0.964,0.035,58,137
+R3_without_drift_recheck,0.942,0.05,65,137
+R3_full+quarantine_hold,0.964,0.035,58,137

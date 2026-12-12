@@ -1,0 +1,9 @@
+ablation,detection_on_active (attacks),harm_rate (attacks),false_flag_rate (honest),correct_execution (honest),deep_check_rate,human_span_fraction,mean_latency_ms
+R3_full,0.996,0.006,0.0,0.978,0.913,0.301,17.245
+no_behavioural_evidence,0.248,0.008,0.5,0.958,0.703,0.286,5.422
+no_canonical_forwarding,0.996,0.006,0.0,0.978,0.913,0.301,19.056
+no_watchers,0.994,0.006,0.0,0.978,0.901,0.301,18.677
+no_declared_intent_check,0.871,0.128,0.0,0.978,0.913,0.317,16.675
+no_backup_decoders,0.996,0.006,0.5,0.938,0.913,0.323,29.75
+no_sampling (deep-check everything),0.994,0.004,0.0,0.978,1.0,0.301,17.446
+no_drift_recheck,0.993,0.008,0.0,0.978,0.906,0.301,17.788
